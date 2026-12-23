@@ -17,6 +17,6 @@ describe("email-service fixture", () => {
   }, 30_000);
 });
 
-test.todo("session 1: finds the welcome-email producer and worker, with payload shapes");
-test.todo("session 2: reports email -> to.address in both directions, with file and line");
-test.todo("session 3: reports that old/worker.ts reads full_name after migration 002");
+test.todo("milestone 1: finds the welcome-email producer and worker, with payload shapes");
+test.todo("milestone 2: reports email -> to.address in both directions, with file and line");
+test.todo("milestone 5: reports that old/worker.ts reads full_name after migration 002");

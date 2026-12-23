@@ -14,7 +14,7 @@ if (values.help) {
   console.error(usage);
   process.exitCode = 2;
 } else {
-  // Fail loudly until session 2: an empty result would read as "safe to deploy".
-  console.error("Analysis is not implemented yet (see the sessions in README.md).");
+  // Fail loudly until milestone 2: an empty result would read as "safe to deploy".
+  console.error("Analysis is not implemented yet (see the milestones in README.md).");
   process.exitCode = 2;
 }
