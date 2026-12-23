@@ -45,3 +45,7 @@ Each one is finished and tested before the next starts.
 
 TypeScript is pinned to 6.0.3. Version 7 no longer exports the classic compiler API
 (`ts.createProgram` and the type checker) that this tool is built on.
+
+## License
+
+[MIT](LICENSE)

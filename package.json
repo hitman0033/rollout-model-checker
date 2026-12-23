@@ -2,6 +2,7 @@
   "name": "rollout-model-checker",
   "version": "0.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Finds changes that are correct in the new version but break while old and new run side by side.",
   "type": "module",
   "engines": {
