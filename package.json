@@ -1,5 +1,5 @@
 {
-  "name": "deploy-skew",
+  "name": "rollout-model-checker",
   "version": "0.0.0",
   "private": true,
   "description": "Finds changes that are correct in the new version but break while old and new run side by side.",
@@ -8,7 +8,7 @@
     "node": ">=22.18"
   },
   "bin": {
-    "deploy-skew": "src/cli.ts"
+    "rollout-model-checker": "src/cli.ts"
   },
   "scripts": {
     "start": "node src/cli.ts",

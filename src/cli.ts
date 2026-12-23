@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { parseArgs } from "node:util";
 
-const usage = "Usage: deploy-skew <repo> <old-commit> <new-commit>";
+const usage = "Usage: rollout-model-checker <repo> <old-commit> <new-commit>";
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,

@@ -1,4 +1,4 @@
-# deploy-skew
+# Rollout Model Checker
 
 Compares two commits of a TypeScript service and reports changes that are correct
 in the new version but break while old and new run side by side during a deploy.
