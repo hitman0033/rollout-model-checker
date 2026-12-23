@@ -1,0 +1,30 @@
+{
+  "name": "deploy-skew",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Finds changes that are correct in the new version but break while old and new run side by side.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "deploy-skew": "src/cli.ts"
+  },
+  "scripts": {
+    "start": "node src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "bullmq": "6.9.0",
+    "ioredis": "6.2.0",
+    "knex": "3.3.0",
+    "pg": "8.23.1",
+    "typescript": "6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/pg": "8.23.1",
+    "vitest": "5.1.2"
+  }
+}
